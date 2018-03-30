@@ -5,6 +5,6 @@ TITULO TERCERO A
 (ADICIONADO CON LAS SECCIONES QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2006)
 CAPITULO I
 De los Organismos Autónomos
-(REFORMADA SU DENOMINACIÓN, P.O. 13 DE DICIEMBRE DE 2024)
+(ADICIONADO, P.O. 23 DE MAYO DE 2006)
 SECCION I
-Del Tribunal en Materia Anticorrupción y Administrativa
+Del Tribunal de Justicia Administrativa
