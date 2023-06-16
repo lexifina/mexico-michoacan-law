@@ -22,4 +22,3 @@ DADO EN EL RECINTO DEL PODER LEGISLATIVO, Morelia, Michoacán de Ocampo, a los 0
 ATENTAMENTE.- PRESIDENTA DE LA MESA DIRECTIVA DIP. JULIETA GARCÍA ZEPEDA.- PRIMER SECRETARIA DIP. DANIELA DE LOS SANTOS TORRES.- SEGUNDA SECRETARIA DIP. LIZ ALEJANDRA HERNÁNDEZ MORALES.- TERCER SECRETARIA.- DIP. ANA BELINDA HURTADO MARÍN. (Firmados).
 En cumplimiento a lo dispuesto por el artículo 60 fracción I y 65 de la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, para su debida publicación y observancia, promulgo el presente Decreto en la residencia del Poder Ejecutivo, en la ciudad de Morelia, Michoacán, al 01 primer día del mes de junio del año 2023 dos mil veintitrés.
 SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR DEL ESTADO.- MTRO. ALFREDO RAMÍREZ BEDOLLA.- EL SECRETARIO DE GOBIERNO.- LIC. CARLOS TORRES PIÑA. (Firmados).
-[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]
