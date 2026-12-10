@@ -242,12 +242,12 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- A model (Claude) wrote the fetch and parse code and chose which ordenamientos to include; it wrote no law text. Every word of law comes from the SCJN compilation's consolidated texts.
-- Scope correction to the earlier SCJN-only model-use statement and the template sentence naming Claude Code: those describe the inherited SCJN acts and tooling, not the four Congress PDF acts here. A GPT-6 worker selected these four acts, wrote the extraction and part-generation scripts, and read their date clauses. It did not write, translate, or correct legal text. The four legal texts are direct text-layer extractions from the official Congress PDFs.
+- A model wrote the fetch and parse code and chose which ordenamientos to include; it wrote no law text. Every word of law comes from the SCJN compilation's consolidated texts.
+- Scope correction to the earlier SCJN-only model-use statement and the template sentence naming an AI model: those describe the inherited SCJN acts and tooling, not the four Congress PDF acts here. A GPT-6 worker selected these four acts, wrote the extraction and part-generation scripts, and read their date clauses. It did not write, translate, or correct legal text. The four legal texts are direct text-layer extractions from the official Congress PDFs.
