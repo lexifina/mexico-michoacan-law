@@ -250,4 +250,4 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - Every word of law comes from the SCJN compilation's consolidated texts.
-- The four legal texts are direct text-layer extractions from the official Congress PDFs.
+- Scope correction to the earlier SCJN-only model-use statement and the template sentence naming an AI model: those describe the inherited SCJN acts and tooling, not the four Congress PDF acts here. The four legal texts are direct text-layer extractions from the official Congress PDFs.
